@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="68%">
+      <stop offset="0" stop-color="#2b0a02"/>
+      <stop offset=".62" stop-color="#080808"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff1dc"/>
+      <stop offset=".48" stop-color="#dad7cd"/>
+      <stop offset="1" stop-color="#ff4e12"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 .2 0 0 .17 0 0 0 0 .02 0 0 0 .6 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="url(#bg)" stroke="#ff4e12" stroke-opacity=".42" stroke-width="3"/>
+  <path d="M25 28h46l-8 14H43v13h25l-7 13H43v15h33l-8 17H25z" fill="url(#steel)" filter="url(#glow)"/>
+  <path d="M83 27h34l-8 16H86c-12 0-21 9-21 21s9 21 21 21h32l-9 16H83c-23 0-40-16-40-37s17-37 40-37z" fill="url(#steel)" opacity=".95" filter="url(#glow)"/>
+  <path d="M36 49h35M69 72h40M31 88h44M87 35l-39 70" stroke="#050505" stroke-width="4" stroke-linecap="square" opacity=".58"/>
+  <path d="M19 108h90" stroke="#ff4e12" stroke-width="2" stroke-dasharray="18 10" opacity=".72"/>
+</svg>
